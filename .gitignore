@@ -1,0 +1,19 @@
+# --- Datos del concurso (publicos: solo diccionario y plantilla) ---
+datos/*
+!datos/diccionario.xlsx
+!datos/plantilla_envio.csv
+
+# Archivo original de la organizacion (nunca se sube)
+Dataset*.txt
+
+# --- Reservado de la organizacion ---
+PRIVADO/
+
+# --- Personal (no se publica) ---
+cuadernos/
+notebooks/
+
+# --- Temporales ---
+.ipynb_checkpoints/
+__pycache__/
+*.zip
